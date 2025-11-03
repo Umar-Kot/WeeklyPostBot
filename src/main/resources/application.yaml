@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: WeeklyPostBot
+
+bot:
+  token: ${BOT_TOKEN}
+  username: ${BOT_USERNAME}
+
+chat:
+  storage:
+    path: "chats.json"
+
+logging:
+  level:
+    kotto.dev.project.WeeklyPostBot: INFO
+    org.springframework.scheduling: INFO
